@@ -1,0 +1,11 @@
+interest,skills,personality,career,description,salary,top_skills
+coding,"python;problem solving;debugging",Analytical,Software Engineer,"Develops software applications and solves real-world technical problems","6-10 LPA","Python;Java;C++;Problem Solving"
+data,"statistics;python;machine learning",Analytical,Data Scientist,"Analyzes data to find patterns and helps companies make data-driven decisions","8-15 LPA","Python;Machine Learning;Statistics"
+design,"creativity;drawing;photoshop",Creative,Graphic Designer,"Creates visual content for brands, marketing, and user interfaces","4-8 LPA","Adobe Photoshop;Illustrator;Creativity"
+teaching,"communication;patience;knowledge",Social,Teacher,"Guides students and helps them understand concepts effectively","3-6 LPA","Communication;Subject Knowledge;Patience"
+management,"leadership;communication;planning",Leadership,Project Manager,"Leads teams to successfully complete projects on time and within budget","10-18 LPA","Leadership;Planning;Team Management"
+mechanical,"designing;machines;production",Practical,Mechanical Engineer,"Designs and develops mechanical systems and machines","5-9 LPA","AutoCAD;Mechanical Design;Manufacturing"
+health,"biology;empathy;care",Social,Doctor/Nurse,"Provides medical care and ensures the well-being of patients","7-20 LPA","Biology;Empathy;Medical Knowledge"
+law,"argument;communication;analysis",Leadership,Lawyer,"Represents clients in legal matters and provides legal advice","6-12 LPA","Communication;Legal Research;Critical Thinking"
+finance,"math;accounts;excel",Analytical,Financial Analyst,"Analyzes financial data to assist companies in investment decisions","5-10 LPA","Excel;Accounting;Financial Analysis"
+marketing,"creativity;social media;communication",Creative,Marketing Manager,"Creates strategies to promote brands and increase sales","6-12 LPA","Creativity;SEO;Advertising"
